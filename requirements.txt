@@ -1,0 +1,3 @@
+# No external packages required. Uses Python standard library (Tkinter).
+# If you need to install tkinter on some Linux distros, install via package manager.
+# Example (Debian/Ubuntu): sudo apt-get install python3-tk
